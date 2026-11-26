@@ -1,1 +1,1 @@
-![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=200&section=header&text=Tint-sabei&fontSize=50&fontColor=ffffff&desc=young%20and%20fresh&descSize=18)
+
